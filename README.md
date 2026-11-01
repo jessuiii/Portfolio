@@ -1,98 +1,68 @@
 <div align="center">
 
-<img src="docs/hero.webp" alt="jesu.devs portfolio hero" width="100%" />
+<img src="docs/hero.jpg" alt="jesu.devs portfolio hero" width="100%" />
 
 # jesu.devs
 
-### My portfolio, built like a dive into the deep sea.
+### My portfolio, made like an art book.
 
-Scroll down and you sink. The light fades, the depth gauge counts down to the Challenger Deep,
-and somewhere along the way you'll find everything I've built.
+Every project gets its own picture: a long-exposure photograph of what the system does, except no camera was involved. Each one is generated live in your browser.
 
 <br />
 
-![HTML](https://img.shields.io/badge/HTML-0b1a24?style=for-the-badge&logo=html5&logoColor=7dd3fc)
-![CSS](https://img.shields.io/badge/CSS-0b1a24?style=for-the-badge&logo=css3&logoColor=7dd3fc)
-![JavaScript](https://img.shields.io/badge/JavaScript-0b1a24?style=for-the-badge&logo=javascript&logoColor=7dd3fc)
-![WebGL](https://img.shields.io/badge/WebGL-0b1a24?style=for-the-badge&logo=webgl&logoColor=7dd3fc)
-![GSAP](https://img.shields.io/badge/GSAP-0b1a24?style=for-the-badge&logo=greensock&logoColor=7dd3fc)
-![No framework](https://img.shields.io/badge/framework-none-0b1a24?style=for-the-badge&labelColor=0b1a24&color=7dd3fc)
-
-<a href="https://jesu-devs.vercel.app"><img src="https://img.shields.io/badge/View%20live-jesu--devs.vercel.app-7dd3fc?style=for-the-badge&labelColor=03202e" alt="View live" height="40" /></a>
-
-<br /><br />
-
-[**Live site**](https://jesu-devs.vercel.app) &nbsp;·&nbsp;
-[**LinkedIn**](https://www.linkedin.com/in/jesu-joel-george/) &nbsp;·&nbsp;
-[**Email**](mailto:jesujoelgeorge@gmail.com) &nbsp;·&nbsp;
-[**PracticePot**](https://practicepot.com/) &nbsp;·&nbsp;
-[**More code**](https://github.com/jesu-devs)
+<a href="https://jesu-devs.vercel.app"><strong>View it live</strong></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/jesu-joel-george/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:jesujoelgeorge@gmail.com">Email</a> &nbsp;·&nbsp;
+<a href="https://practicepot.com/">PracticePot</a> &nbsp;·&nbsp;
+<a href="https://github.com/jesu-devs">More code</a>
 
 </div>
-
-<br />
-
-<div align="center">
-  <img src="docs/preview.webp" alt="Scrolling through the portfolio" width="92%" />
-  <br />
-  <sub>A full scroll, from the surface all the way down.</sub>
-</div>
-
-<br />
-
-## What's inside
-
-| | |
-|---|---|
-| **The Deep** | The whole background is a live WebGL shader. Sunlight ripples through the water up top, and it gets darker and quieter the further you scroll. Your cursor works like a diver's torch. |
-| **Depth gauge** | A little capsule on the right counts metres as you scroll: surface, twilight zone, midnight zone, abyss, hadal zone, and finally 10,935 m at the Challenger Deep. |
-| **PracticePot** | A SaaS simulated learning platform for accounting and finance gets its own section, with a mock browser that types out a live simulation and fills in a ledger. I'm one of the core developers of the product. |
-| **Selected systems** | A sideways scrolling rail of project cards, each with an animated pipeline showing how data actually moves through it. Patented work gets a glowing ribbon. |
-| **Credentials** | AWS Solutions Architect Associate (SAA-C03) and Azure AI Apps and Agents Developer Associate (AI-103), each linked to its official verification page. |
-| **A real terminal** | Type `help`, `projects`, `certs`, `patents`, `linkedin` or, if you're hiring, `sudo hire jesu`. |
-| **Boot sequence** | The page boots like an old BIOS before it lets you in. Press Enter to skip. |
 
 <br />
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/practicepot.webp" alt="PracticePot section" /></td>
-    <td width="50%"><img src="docs/projects.webp" alt="Project cards" /></td>
+    <td width="50%"><img src="docs/practicepot.jpg" alt="PracticePot plate" /></td>
+    <td width="50%"><img src="docs/fiana.jpg" alt="Fiana plate" /></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/certs.webp" alt="Certifications" /></td>
-    <td width="50%"><img src="docs/terminal.webp" alt="Interactive terminal" /></td>
+    <td width="50%"><img src="docs/leafguard.jpg" alt="LeafGuard plate" /></td>
+    <td width="50%"><img src="docs/clara.jpg" alt="Clara plate" /></td>
   </tr>
 </table>
 
-<div align="center">
-  <img src="docs/mobile.webp" alt="Mobile layout" width="80%" />
-  <br />
-  <sub>Fully responsive. The hero adapts to screen height too, so the buttons are always in view.</sub>
-</div>
+## The pictures
 
-<br />
+There's one fragment shader behind the whole page. It draws a different form for each project:
 
-## Built to run smoothly anywhere
-
-Fancy effects are only fun if they don't make a cheap laptop cry. So the site checks what it's running on and picks one of four quality levels, then keeps watching the frame rate and steps down if things start to stutter.
-
-| Level | Who gets it | What changes |
+| Project | What it does | Its picture |
 |---|---|---|
-| **3 Full** | Strong machines in Chrome, Edge or Firefox | Everything on: frosted glass blur, two caustic light layers, film grain, glinting name |
-| **2 Balanced** | Safari, 4 core machines, older Intel graphics, phones | Glass becomes solid frosted panels, one light layer, still grain |
-| **1 Light** | Weak PCs | Background at 30 fps and lower resolution, native scrolling, no ambient loops |
-| **0 Static** | Software rendering or "reduce motion" turned on | The ocean is drawn once and only redrawn as you scroll |
+| **PracticePot** | Finance students do the real job before they get the real job | A pot on a wheel, drawn in light |
+| **Fiana** | An AI interviewer that talks, listens and tells you the truth | Ribbons of a voice waveform |
+| **Scorely** | AI that evaluates and scores, patent published | One long sweep of a gauge needle |
+| **FinEcho** | Every sales call gets heard, translated and scored | Ripples spreading from two calls |
+| **Quantum-Inspired IDS** | An intrusion detector that remembers who keeps knocking, patent published | Streaks of traffic, and one line that burns in |
+| **Ascend** | A coach that actually knows your lifts | Bars of light climbing like stairs |
+| **Ethara** | Trello meets Asana, built from the database up | Cards drifting through three columns |
+| **LeafGuard** | Point a camera at a leaf, get a diagnosis | Veins seen against the light |
+| **Clara** | Turns sales calls into voice agents you can deploy | A glowing helix |
 
-Animations also pause whenever their section is off screen, and the background stops completely when the tab is hidden.
+As you scroll, one picture burns through dark into the next, and your cursor stirs the light.
 
-Want to see a specific level? Add `?q=0` to `?q=3` to the URL.
+<table>
+  <tr>
+    <td width="50%"><img src="docs/mobile-1.jpg" alt="Phone hero" /></td>
+    <td width="50%"><img src="docs/mobile-2.jpg" alt="Phone project page" /></td>
+  </tr>
+</table>
 
-<br />
+## Built to stay smooth
+
+The pictures are soft on purpose, so they can render small and get scaled up. That's what keeps the page light on weak laptops. If frames still run slow, it drops the resolution and the frame rate. It stops drawing when the tab is hidden, shows a still frame if you've turned on reduced motion, and everything still reads without WebGL.
 
 ## Run it locally
 
-No build step and no dependencies. It's just three files.
+No build step and no dependencies.
 
 ```bash
 git clone https://github.com/jessuiii/Portfolio.git
@@ -100,26 +70,19 @@ cd Portfolio
 python3 -m http.server 5173
 ```
 
-Then open [localhost:5173](http://localhost:5173). Or skip all that and see it live at **[jesu-devs.vercel.app](https://jesu-devs.vercel.app)**. Any static host works for deploying it: GitHub Pages, Vercel, Netlify, Cloudflare Pages.
-
-<br />
+Then open [localhost:5173](http://localhost:5173). Any static host can serve it.
 
 ## How it's put together
 
 ```
 Portfolio/
 ├── index.html      every section and all the copy
-├── styles.css      design system, layout and the quality levels
-├── main.js         boot screen, WebGL ocean, depth gauge, scroll animations, terminal
-├── assets/         photos (WebP)
-└── docs/           README screenshots
+├── styles.css      layout and type
+├── main.js         the shader, scroll transitions and ticker
+└── docs/           README screenshots and the share image
 ```
 
-- **Vanilla everything.** No React, no bundler, no framework.
-- **GSAP and ScrollTrigger** handle the scroll animations and the pinned project rail.
-- **Lenis** adds smooth scrolling on machines that can handle it.
-- **A hand-written GLSL shader** draws the ocean, the caustics and the drifting marine snow.
-- **Fonts:** Bricolage Grotesque, Instrument Serif and JetBrains Mono.
+Vanilla HTML, CSS and JavaScript with raw WebGL. Type is Bodoni Moda and Geist.
 
 <br />
 
