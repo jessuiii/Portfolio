@@ -211,7 +211,8 @@ function plates() {
     fades.forEach((el) => {
       const r = el.getBoundingClientRect();
       if (r.bottom < -40 || r.top > vh) return;
-      el.style.opacity = clamp((r.bottom - 60) / (vh * 0.26)).toFixed(3);
+      // the hero copy starts near the top, so it fades by how far it has travelled, not where it sits
+      el.style.opacity = (el.classList.contains("hero__top") ? clamp(1 - scrollY / Math.max(1, r.top + scrollY - 20)) : clamp((r.bottom - 60) / (vh * 0.26))).toFixed(3);
     });
   }
 
