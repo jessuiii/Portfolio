@@ -1,31 +1,28 @@
 /* jesu.devs: a few small things, no dependencies */
 (() => {
   "use strict";
-  document.documentElement.classList.add("js");
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (s) => document.querySelector(s);
-  const $$ = (s) => [...document.querySelectorAll(s)];
 
-  /* Kerala time in the nav */
+  /* local time in Kerala */
   const clock = $("#clock");
   const tick = () => {
-    clock.textContent = new Date().toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" });
+    clock.textContent = new Date().toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" }) + " here";
   };
   tick(); setInterval(tick, 20000);
 
-  /* Fine Labs recording: play only while it's on screen */
+  /* the Fine Labs recording plays only while it's on screen */
   const video = $("#flVideo");
-  if (video) {
-    if (reduce) video.controls = true;
-    else new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) video.play().catch(() => { video.controls = true; });
+  if (video && !reduce) {
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) video.play().catch(() => {});
       else video.pause();
-    }, { threshold: 0.25 }).observe(video);
+    }, { threshold: 0.3 }).observe(video);
   }
 
-  /* drag the polaroids around */
-  let z = 10;
-  $$("[data-drag]").forEach((el) => {
+  /* photos you can rearrange */
+  let z = 5;
+  document.querySelectorAll("[data-drag]").forEach((el) => {
     let sx = 0, sy = 0, ox = 0, oy = 0, on = false;
     el.addEventListener("pointerdown", (e) => {
       on = true; el.setPointerCapture(e.pointerId);
@@ -42,21 +39,14 @@
     el.addEventListener("pointercancel", up);
   });
 
-  /* copy the email */
-  const btn = $("#copyEmail"), label = $("#copyLabel");
+  /* copy the email address */
+  const btn = $("#copyEmail"), hint = $("#copyHint");
   let t = 0;
   btn.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(btn.dataset.email);
-      label.textContent = "copied, talk soon"; btn.classList.add("is-copied");
-      clearTimeout(t);
-      t = setTimeout(() => { label.textContent = "copy"; btn.classList.remove("is-copied"); }, 2200);
+      hint.textContent = "copied";
+      clearTimeout(t); t = setTimeout(() => { hint.textContent = "click to copy"; }, 2000);
     } catch { location.href = "mailto:" + btn.dataset.email; }
   });
-
-  /* soft reveal for the big blocks */
-  const io = new IntersectionObserver((es) => es.forEach((e) => {
-    if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
-  }), { rootMargin: "0px 0px -6% 0px" });
-  $$(".feature__media, .moment__photo, .photos").forEach((el) => { el.classList.add("rv"); io.observe(el); });
 })();

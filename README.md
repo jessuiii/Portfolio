@@ -13,11 +13,13 @@
 
 ## What's on it
 
-- **Fine Labs** up front, with a screen recording of the real product.
-- An index of everything else I've built: Scorely and the Quantum-Inspired IDS (both patented), Fiana, FinEcho, PracticePot, LeafGuard, Clara, Ascend and Ethara.
-- A bit about me, photos you can drag around, and the day TCS leadership came to see our work.
+One quiet column, written in my own words.
 
-The thin gold double line on the page is kasavu, the border on a Kerala mundu.
+- **Fine Labs** up front, with a screen recording of the real product.
+- Everything else I've built, one line each, opening for details: Scorely and the Quantum-Inspired IDS (both patented), Fiana, FinEcho, PracticePot, LeafGuard, Clara, Ascend and Ethara.
+- Photos you can drag around, and the day TCS leadership came to see our work.
+
+No web fonts: it uses your device's own typeface. The only colour is the thin gold double line, kasavu, the border on a Kerala mundu. It follows your light or dark mode.
 
 ## Run it locally
 
@@ -38,7 +40,7 @@ Portfolio/
 ├── index.html      every section and all the copy
 ├── styles.css      layout and type
 ├── main.js         clock, video, draggable photos, copy-email
-├── assets/         photos, badges, and the Fine Labs recording
+├── assets/         photos and the Fine Labs recording
 └── docs/           share image
 ```
 
