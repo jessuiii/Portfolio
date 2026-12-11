@@ -4,212 +4,324 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Jesu Joel George | Engineer</title>
-<meta name="description" content="Jesu Joel George. I build AI systems, I'm one of the core developers of PracticePot, and I have two published patents." />
+<meta name="description" content="Jesu Joel George builds AI systems and the products around them. Founder of Fine Labs, two published patents, AWS and Azure certified." />
 <link rel="canonical" href="https://jesu-devs.vercel.app/" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://jesu-devs.vercel.app/" />
 <meta property="og:title" content="Jesu Joel George | Engineer" />
-<meta property="og:description" content="I build AI systems, I'm one of the core developers of PracticePot, and I have two published patents." />
+<meta property="og:description" content="I build AI systems and the products around them. Founder of Fine Labs, two published patents." />
 <meta property="og:image" content="https://jesu-devs.vercel.app/docs/og.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://jesu-devs.vercel.app/docs/og.jpg" />
-<meta name="theme-color" content="#0b1210" />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%230b1210'/><text x='11' y='24' font-family='Georgia' font-size='22' fill='%23f2ecdf'>J</text></svg>" />
+<meta name="theme-color" content="#faf9f6" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23121110'/><rect y='24' width='32' height='3' fill='%23c4952f'/><rect y='28.5' width='32' height='1.2' fill='%23c4952f'/><text x='16' y='20' text-anchor='middle' font-family='Arial' font-weight='800' font-size='16' fill='%23faf9f6'>J</text></svg>" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Geist:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=61" />
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=IBM+Plex+Mono:wght@400;500&family=Gochi+Hand&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=200" />
 </head>
 <body>
 
+<div class="frame">
+
 <header class="nav">
-  <a href="#top" class="nav__logo">jesu.devs</a>
+  <a href="#top" class="nav__name">Jesu Joel George</a>
   <nav class="nav__links" aria-label="Sections">
     <a href="#work">Work</a>
-    <a href="#proof">Proof</a>
+    <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
+  <span class="nav__time mono"><span class="dot" aria-hidden="true"></span>Kerala <span id="clock">--:--</span></span>
 </header>
-
-<canvas class="plate" id="plate" aria-hidden="true"></canvas>
-<div class="grain" id="grain" aria-hidden="true"></div>
 
 <main>
 
-<section class="sheet hero" id="top" data-s="silk" data-side="0">
-  <div class="hero__top">
-    <p class="lead">I build <em>intelligent systems</em> from scratch, and I keep them running long after the demo is over.</p>
-    <div class="ctas">
-      <a href="#work" class="btn">See the work</a>
-      <a href="#contact" class="btn btn--line">Say hello</a>
-    </div>
-  </div>
-  <h1 class="name" id="name"><span>Jesu</span> <span>Joel</span> <span>George</span></h1>
-</section>
+<!-- ───────── HERO ───────── -->
+<section class="hero" id="top">
+  <p class="hero__meta mono"><span>Engineer</span><span>Founder of Fine Labs</span><span>Open to good problems</span></p>
 
-<div class="ticker" aria-hidden="true"><div class="ticker__track" id="ticker"></div></div>
+  <h1 class="hero__name">
+    <span class="line">Jesu Joel</span>
+    <span class="line">George<span class="hero__pic"><img src="assets/me-offline.webp" width="825" height="1100" alt="" /></span><span class="hand hand--hero" aria-hidden="true">offline mode, yes I go outside</span></span>
+  </h1>
 
-<section class="sheet about" id="about" data-s="calm" data-side="0">
-  <div class="col">
-    <p class="big rv">I care about every layer of what I build, from the data and the models to <em>the last pixel on the screen.</em></p>
-    <p class="body rv">I like turning rough ideas into products people actually rely on, and nothing feels finished to me until it runs smoothly in the real world.</p>
-  </div>
-</section>
+  <div class="kasavu" aria-hidden="true"></div>
 
-<div id="work">
-
-<article class="sheet sys " data-s="pot" data-side="1">
-  <div class="col">
-    <div class="sys__name"><p class="tag rv">SaaS, accounting and finance</p>
-    <h2 class="title title--long rv">PracticePot</h2></div>
-    <div class="sys__label">
-    <p class="hook rv">A simulated universe where finance students do the real job before they get the real job.</p>
-    <p class="body rv">PracticePot is a SaaS company building a simulated learning platform for accounting and finance. Learners work on mock statutory portals and real case studies, so day one at a firm feels familiar.</p>
-    <p class="body rv">I'm one of the core developers behind the product. I also built the AI integration inside it, which helps students get familiar with each simulation so they understand what they're doing and why.</p>
-    <div class="links rv"><a class="btn" href="https://practicepot.com/" target="_blank" rel="noopener">Visit practicepot.com</a></div>
-    </div>
-  </div>
-</article>
-
-<article class="sheet sys sys--r" data-s="voice" data-side="-1">
-  <div class="col">
-    <div class="sys__name"><p class="tag rv">Voice AI for interviews</p>
-    <h2 class="title rv">Fiana</h2></div>
-    <div class="sys__label">
-    <p class="hook rv">An AI interviewer that talks, listens, and tells you the truth.</p>
-    <p class="body rv">Fully spoken mock interviews for Finprov students, set up like a live video call. The report backs every score with evidence and a stronger example answer. It runs on Groq: gpt-oss 120B and 20B do the thinking, and Whisper large-v3-turbo handles speech.</p>
-    <ol class="pipe rv"><li>CV</li><li>Track</li><li>Voice call</li><li>Scoring</li><li>Report</li></ol>
-    <div class="links rv"><a class="btn" href="mailto:jesujoelgeorge@gmail.com?subject=Fiana%20demo">Request a demo</a></div>
-    </div>
-  </div>
-</article>
-
-<article class="sheet sys " data-s="gauge" data-side="1">
-  <div class="col">
-    <div class="sys__name"><p class="tag rv">Patent published</p>
-    <h2 class="title rv">Scorely</h2></div>
-    <div class="sys__label">
-    <p class="hook rv">AI that evaluates and scores, with a published patent behind it.</p>
-    <p class="body rv">I built the AI evaluation backend behind Scorely, and the method is published as a patent. Happy to walk you through the architecture and the claims.</p>
-    <ol class="pipe rv"><li>Submission</li><li>AI evaluation</li><li>Score</li><li>Feedback</li></ol>
-    <div class="links rv"><a class="btn" href="mailto:jesujoelgeorge@gmail.com?subject=Scorely">Ask me about it</a></div>
-    </div>
-  </div>
-</article>
-
-<article class="sheet sys sys--r" data-s="ripple" data-side="-1">
-  <div class="col">
-    <div class="sys__name"><p class="tag rv">Self-hosted call intelligence</p>
-    <h2 class="title rv">FinEcho</h2></div>
-    <div class="sys__label">
-    <p class="hook rv">Every sales call gets heard, translated and scored.</p>
-    <p class="body rv">Built end to end. Recordings travel from counsellors' phones to an ML server. A fine-tuned Llama 3.2 3B on vLLM scores each call on a 0 to 10 rubric, in Malayalam and Kannada, and writes "say this instead" coaching notes.</p>
-    <ol class="pipe rv"><li>Phone</li><li>Drive</li><li>Whisper</li><li>IndicTrans2</li><li>Llama 3.2</li><li>CRM</li></ol>
-    <div class="links rv"><a class="btn" href="https://github.com/jesu-devs" target="_blank" rel="noopener">jesu-devs on GitHub</a></div>
-    </div>
-  </div>
-</article>
-
-<article class="sheet sys " data-s="knock" data-side="1">
-  <div class="col">
-    <div class="sys__name"><p class="tag rv">Patent published</p>
-    <h2 class="title title--long rv">Quantum-Inspired IDS</h2></div>
-    <div class="sys__label">
-    <p class="hook rv">An intrusion detector with a memory. It remembers who keeps knocking.</p>
-    <p class="body rv">A Random Forest sets the baseline, a quantum-inspired engine adjusts risk by behaviour entropy, and per-IP threat memory catches slow attackers even when every packet looks harmless. Built on work by Steve Mathew.</p>
-    <ol class="pipe rv"><li>Traffic</li><li>Features</li><li>Random forest</li><li>Q-risk</li><li>Threat memory</li></ol>
-    <div class="links rv"><a class="btn" href="https://github.com/jessuiii/ai-threat-monitoring" target="_blank" rel="noopener">Source</a></div>
-    </div>
-  </div>
-</article>
-
-<article class="sheet sys sys--r" data-s="stairs" data-side="-1">
-  <div class="col">
-    <div class="sys__name"><p class="tag rv">AI fitness tracker</p>
-    <h2 class="title rv">Ascend</h2></div>
-    <div class="sys__label">
-    <p class="hook rv">A coach that actually knows your lifts.</p>
-    <p class="body rv">Split scheduling, live set logging, estimated 1RMs and strength tiers you unlock as you get stronger, plus an AI coach you can chat with. Built with Next.js 15, Supabase and Groq.</p>
-    <ol class="pipe rv"><li>Onboard</li><li>Schedule</li><li>Log sets</li><li>1RM tiers</li><li>AI coach</li></ol>
-    <div class="links rv"><a class="btn" href="https://ascend-fitness-tracker.vercel.app" target="_blank" rel="noopener">Try it live</a><a class="btn btn--line" href="https://github.com/jessuiii/ascend-fitness-tracker" target="_blank" rel="noopener">Source</a></div>
-    </div>
-  </div>
-</article>
-
-<article class="sheet sys " data-s="board" data-side="1">
-  <div class="col">
-    <div class="sys__name"><p class="tag rv">Team task manager</p>
-    <h2 class="title rv">Ethara</h2></div>
-    <div class="sys__label">
-    <p class="hook rv">Trello meets Asana, built from the database up.</p>
-    <p class="body rv">Role-based access, project membership, drag-and-drop Kanban, overdue tracking and completion analytics. FastAPI and PostgreSQL behind a React front end.</p>
-    <ol class="pipe rv"><li>JWT auth</li><li>RBAC</li><li>Projects</li><li>Kanban</li><li>Insights</li></ol>
-    <div class="links rv"><a class="btn" href="https://ethara-assignment-zng8.onrender.com" target="_blank" rel="noopener">Try it live</a><a class="btn btn--line" href="https://github.com/jessuiii/ethara-assignment" target="_blank" rel="noopener">Source</a></div>
-    </div>
-  </div>
-</article>
-
-<article class="sheet sys sys--r" data-s="leaf" data-side="-1">
-  <div class="col">
-    <div class="sys__name"><p class="tag rv">Computer vision for plants</p>
-    <h2 class="title rv">LeafGuard</h2></div>
-    <div class="sys__label">
-    <p class="hook rv">Point a camera at a leaf. Get a diagnosis.</p>
-    <p class="body rv">Detection for 39+ diseases across 14+ plant types, with treatment tips and optional 3D visualisation. I benchmarked a bunch of CNN backbones, and the best one hit 99.76% on the tomato subset.</p>
-    <ol class="pipe rv"><li>Camera</li><li>FastAPI</li><li>CNN</li><li>Diagnosis</li><li>3D GLB</li></ol>
-    <div class="links rv"><a class="btn" href="https://github.com/jessuiii/leafguard" target="_blank" rel="noopener">Source</a></div>
-    </div>
-  </div>
-</article>
-
-<article class="sheet sys " data-s="helix" data-side="1">
-  <div class="col">
-    <div class="sys__name"><p class="tag rv">Voice agents and automation</p>
-    <h2 class="title rv">Clara</h2></div>
-    <div class="sys__label">
-    <p class="hook rv">Turns sales calls into voice agents you can actually deploy.</p>
-    <p class="body rv">A zero-cost, local pipeline. Demo-call transcripts become Retell AI agent specs, and onboarding calls deep-merge updates into v2 with an auto-generated changelog.</p>
-    <ol class="pipe rv"><li>Demo call</li><li>Extract</li><li>Memo v1</li><li>Onboarding</li><li>Agent v2</li></ol>
-    <div class="links rv"><a class="btn" href="https://github.com/jessuiii/clara-ai-pipelinie" target="_blank" rel="noopener">Source</a></div>
-    </div>
-  </div>
-</article>
-
-</div>
-
-<section class="sheet proof" id="proof" data-s="low" data-side="0">
-  <div class="col">
-    <h2 class="title title--m rv">Checked by someone <em>other than me.</em></h2>
-    <ul class="cards">
-      <li class="rv"><a class="card card--coral" href="https://cp.certmetrics.com/amazon/en/public/verify/credential/75749af5ba634e5fb3ed65b2deeda171" target="_blank" rel="noopener"><b>AWS</b><span>Solutions Architect Associate, SAA-C03</span><u>Verify</u></a></li>
-      <li class="rv"><a class="card card--sky" href="https://learn.microsoft.com/en-us/users/JesuJoelGeorge-8819/credentials/A74CD284F980DD52" target="_blank" rel="noopener"><b>Azure</b><span>AI Apps and Agents Developer Associate, AI-103</span><u>Verify</u></a></li>
-      <li class="rv"><a class="card card--gold" href="mailto:jesujoelgeorge@gmail.com?subject=Your%20patents"><b>2 patents</b><span>Published: Scorely and Quantum-Inspired IDS</span><u>Ask me</u></a></li>
-      <li class="rv"><a class="card card--sage" href="https://github.com/jessuiii" target="_blank" rel="noopener"><b>jessuiii</b><span>There's more in the repo</span><u>GitHub</u></a></li>
-      <li class="rv"><a class="card card--lilac" href="https://github.com/jesu-devs" target="_blank" rel="noopener"><b>jesu-devs</b><span>And more on this one</span><u>GitHub</u></a></li>
-    </ul>
+  <div class="hero__grid">
+    <p class="hero__lede">I build AI systems and the products around them, then keep them running long after the demo is over.</p>
+    <dl class="facts">
+      <div><dt>Now</dt><dd>Founder, <a href="#work">Fine Labs</a></dd></div>
+      <div><dt>Before</dt><dd>Core developer, PracticePot</dd></div>
+      <div><dt>Patents</dt><dd>2 published</dd></div>
+      <div><dt>Certified</dt><dd>AWS SAA-C03 · Azure AI-103</dd></div>
+    </dl>
   </div>
 </section>
 
+<!-- ───────── WORK ───────── -->
+<section class="sect" id="work">
+  <header class="sect__head">
+    <h2 class="h2">Work</h2>
+    <p class="mono sect__count">10 projects · 1 company</p>
+  </header>
 
-<section class="sheet contact" id="contact" data-s="ember" data-side="0">
-  <div class="col">
-    <a class="contact__big" href="mailto:jesujoelgeorge@gmail.com">Let's<br /><em>build it.</em></a>
-    <div class="links">
-      <a class="btn" href="mailto:jesujoelgeorge@gmail.com">jesujoelgeorge@gmail.com</a>
-      <a class="btn btn--line" href="https://www.linkedin.com/in/jesu-joel-george/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn--line" href="https://github.com/jessuiii" target="_blank" rel="noopener">GitHub</a>
+  <!-- Fine Labs -->
+  <article class="feature">
+    <div class="feature__media">
+      <video id="flVideo" src="assets/work/finelabs.mp4" poster="assets/work/finelabs-poster.webp" muted loop playsinline preload="metadata" aria-label="Screen recording of the Fine Labs app: today's task, then the path page"></video>
+      <span class="feature__live mono"><span class="dot" aria-hidden="true"></span>finelabs.cloud</span>
+    </div>
+
+    <div class="feature__info">
+      <div class="feature__title">
+        <p class="mono label">01 · Founder · 2026 to now</p>
+        <h3 class="h3">Fine Labs</h3>
+        <p class="feature__tagline">LeetCode for cloud engineering.</p>
+        <a class="btn" href="https://www.finelabs.cloud/learn" target="_blank" rel="noopener">Try today's task <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="feature__text">
+        <p>Fine Labs gets people ready for AWS and Azure certifications by having them do the work. You pick a cloud and a path, then climb five levels of hands-on labs inside simulated consoles that look and behave like the real ones, with less help at every level.</p>
+        <p>Every one of the 600 cases is written by hand, checked against the vendor's documentation and solved by a test. Marks come from deterministic checks and answer keys, never from a model. I built it end to end: the simulation engine, the consoles, the API and the infrastructure it runs on.</p>
+      </div>
+      <dl class="stats">
+        <div><dt>600</dt><dd>hand-written labs</dd></div>
+        <div><dt>12</dt><dd>career paths</dd></div>
+        <div><dt>2</dt><dd>clouds, AWS and Azure</dd></div>
+        <div><dt>0</dt><dd>model calls in grading</dd></div>
+      </dl>
+    </div>
+
+  </article>
+
+  <!-- index of everything else -->
+  <div class="index">
+    <p class="mono label index__label">More things I've built</p>
+
+    <details class="row">
+      <summary>
+        <span class="row__n mono">02</span>
+        <span class="row__name">Scorely</span>
+        <span class="row__line">AI that evaluates and scores work, with a published patent behind it.</span>
+        <span class="row__tag mono">patent</span>
+      </summary>
+      <div class="row__body">
+        <p>I built the AI evaluation backend behind Scorely: submissions go in, the system evaluates them against a rubric, and a score comes out with feedback that explains it. The method is published as a patent. Happy to walk you through the architecture and the claims.</p>
+        <p class="pipe mono">submission → ai evaluation → score → feedback</p>
+        <p class="row__links"><a href="mailto:jesujoelgeorge@gmail.com?subject=Scorely">Ask me about it ↗</a></p>
+      </div>
+    </details>
+
+    <details class="row">
+      <summary>
+        <span class="row__n mono">03</span>
+        <span class="row__name">Quantum-Inspired IDS</span>
+        <span class="row__line">An intrusion detector that remembers who keeps knocking.</span>
+        <span class="row__tag mono">patent</span>
+      </summary>
+      <div class="row__body">
+        <p>A Random Forest sets the baseline, a quantum-inspired engine adjusts risk by behaviour entropy, and a per-IP threat memory catches slow attackers even when every single packet looks harmless. Comes with a live dashboard. Built on work by Steve Mathew, and published as a patent.</p>
+        <p class="pipe mono">traffic → features → random forest → q-risk → threat memory</p>
+        <p class="row__links"><a href="https://github.com/jessuiii/ai-threat-monitoring" target="_blank" rel="noopener">Source ↗</a></p>
+      </div>
+    </details>
+
+    <details class="row">
+      <summary>
+        <span class="row__n mono">04</span>
+        <span class="row__name">Fiana</span>
+        <span class="row__line">An AI interviewer that talks, listens, and tells you the truth.</span>
+        <span class="row__tag mono">voice ai</span>
+      </summary>
+      <div class="row__body">
+        <p>Fully spoken mock interviews for Finprov students, set up like a live video call. The AI asks out loud, the mic closes when you stop talking, and the report backs every score with evidence and a stronger example answer. The language model and speech-to-text switch between self-hosted and hosted with one config change.</p>
+        <p class="pipe mono">cv → track → voice call → scoring → report</p>
+        <p class="row__links"><a href="mailto:jesujoelgeorge@gmail.com?subject=Fiana%20demo">Request a demo ↗</a></p>
+      </div>
+    </details>
+
+    <details class="row">
+      <summary>
+        <span class="row__n mono">05</span>
+        <span class="row__name">FinEcho</span>
+        <span class="row__line">Every sales call gets heard, translated and scored.</span>
+        <span class="row__tag mono">speech · ml-ops</span>
+      </summary>
+      <div class="row__body">
+        <p>Built end to end. Recordings travel from counsellors' phones to an ML server through an Android uploader. faster-whisper transcribes, IndicTrans2 translates, and a fine-tuned Llama 3.2 3B on vLLM scores every call on a 0 to 10 rubric before pushing it to the CRM. It handles Malayalam and Kannada in their own scripts, and writes "say this instead" coaching notes.</p>
+        <p class="pipe mono">phone → drive → whisper → indictrans2 → llama 3.2 → crm</p>
+      </div>
+    </details>
+
+    <details class="row">
+      <summary>
+        <span class="row__n mono">06</span>
+        <span class="row__name">PracticePot</span>
+        <span class="row__line">Finance students do the real job before they get the real job.</span>
+        <span class="row__tag mono">past role</span>
+      </summary>
+      <div class="row__body">
+        <p>A simulated learning platform for accounting and finance: mock statutory portals, banking drills and real case studies, so filing, reconciling and submitting feels familiar on day one at a firm. I was one of the core developers, and built the AI integration that walks students through each simulation.</p>
+      </div>
+    </details>
+
+    <details class="row">
+      <summary>
+        <span class="row__n mono">07</span>
+        <span class="row__name">LeafGuard</span>
+        <span class="row__line">Point a camera at a leaf. Get a diagnosis.</span>
+        <span class="row__tag mono">computer vision</span>
+      </summary>
+      <div class="row__body">
+        <p>Detection for 39+ diseases across 14+ plant types, with treatment tips and optional 3D visualisation. I benchmarked a range of CNN backbones, and the best one hit 99.76% on the tomato subset.</p>
+        <p class="pipe mono">camera → fastapi → cnn → diagnosis → 3d glb</p>
+        <p class="row__links"><a href="https://github.com/jessuiii/leafguard" target="_blank" rel="noopener">Source ↗</a></p>
+      </div>
+    </details>
+
+    <details class="row">
+      <summary>
+        <span class="row__n mono">08</span>
+        <span class="row__name">Clara</span>
+        <span class="row__line">Turns sales calls into voice agents you can actually deploy.</span>
+        <span class="row__tag mono">automation</span>
+      </summary>
+      <div class="row__body">
+        <p>A zero-cost local pipeline. Demo-call transcripts become Retell AI agent specs, and onboarding calls deep-merge updates into a v2 with an auto-generated changelog, plus a dashboard to review every change.</p>
+        <p class="pipe mono">demo call → extract → memo v1 → onboarding → agent v2</p>
+        <p class="row__links"><a href="https://github.com/jessuiii/clara-ai-pipelinie" target="_blank" rel="noopener">Source ↗</a></p>
+      </div>
+    </details>
+
+    <details class="row">
+      <summary>
+        <span class="row__n mono">09</span>
+        <span class="row__name">Ascend</span>
+        <span class="row__line">A fitness tracker with a coach that actually knows your lifts.</span>
+        <span class="row__tag mono">full-stack</span>
+      </summary>
+      <div class="row__body">
+        <p>Split scheduling, live set logging, estimated one-rep maxes and strength tiers you unlock as you get stronger, plus an AI coach you can chat with. Next.js, Supabase and Groq.</p>
+        <p class="row__links"><a href="https://ascend-fitness-tracker.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/jessuiii/ascend-fitness-tracker" target="_blank" rel="noopener">Source ↗</a></p>
+      </div>
+    </details>
+
+    <details class="row">
+      <summary>
+        <span class="row__n mono">10</span>
+        <span class="row__name">Ethara</span>
+        <span class="row__line">Trello meets Asana, built from the database up.</span>
+        <span class="row__tag mono">full-stack</span>
+      </summary>
+      <div class="row__body">
+        <p>Role-based access, project membership, drag-and-drop Kanban, overdue tracking and a dashboard with completion analytics. FastAPI and PostgreSQL behind a React front end.</p>
+        <p class="row__links"><a href="https://ethara-assignment-zng8.onrender.com" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/jessuiii/ethara-assignment" target="_blank" rel="noopener">Source ↗</a></p>
+      </div>
+    </details>
+
+    <p class="index__more">Plenty more on <a href="https://github.com/jessuiii" target="_blank" rel="noopener">github/jessuiii</a> and <a href="https://github.com/jesu-devs" target="_blank" rel="noopener">github/jesu-devs</a>.</p>
+  </div>
+</section>
+
+<!-- ───────── ABOUT ───────── -->
+<section class="sect about" id="about">
+  <header class="sect__head">
+    <h2 class="h2">About</h2>
+  </header>
+
+  <div class="about__grid">
+    <div class="photos">
+      <figure class="polaroid polaroid--a" data-drag>
+        <img src="assets/me-suit.webp" width="1039" height="1232" alt="Jesu Joel George smiling in a blue suit" draggable="false" loading="lazy" />
+        <figcaption class="hand">work mode</figcaption>
+      </figure>
+      <figure class="polaroid polaroid--b" data-drag>
+        <img src="assets/me-offline.webp" width="825" height="1100" alt="Jesu Joel George in a mundu and linen shirt among bamboo" draggable="false" loading="lazy" />
+        <figcaption class="hand">home mode</figcaption>
+      </figure>
+      <p class="hand hand--drag" aria-hidden="true">↑ these move, by the way</p>
+    </div>
+
+    <div class="about__text">
+      <p class="lede">I care about every layer of what I build, from the data and the models to the last pixel on the screen.</p>
+      <p>I'm an engineer from Kerala. I like hard problems, clean code, and turning rough ideas into products people actually rely on. Nothing feels finished to me until it runs smoothly in the real world, which is why most of my projects have a deploy script and a dashboard, not just a notebook.</p>
+      <p>That mundu in the photo has a gold border called kasavu. It's the thin double line you'll find throughout this page.</p>
+
+      <dl class="stack">
+        <div><dt>Interface</dt><dd>Next.js, React, TypeScript, WebGL</dd></div>
+        <div><dt>Backend</dt><dd>FastAPI, Django, Node, Prisma</dd></div>
+        <div><dt>Models</dt><dd>Llama 3.2 fine-tuning, PyTorch, Whisper, LangGraph, MCP</dd></div>
+        <div><dt>Data</dt><dd>Postgres, MySQL, Supabase, Redis</dd></div>
+        <div><dt>Infra</dt><dd>AWS, Azure, vLLM, Docker, Vercel, Render</dd></div>
+      </dl>
     </div>
   </div>
-    <footer class="foot">
-    <span>© 2026 Jesu Joel George</span>
-    <span>jesu was here, built by vibing with Claude Code</span>
-  </footer>
+</section>
+
+<!-- ───────── MOMENT ───────── -->
+<section class="sect moment">
+  <figure class="moment__photo">
+    <img src="assets/tcs.webp" width="1179" height="1018" alt="Jesu Joel George at Finprov Learning with Arun Vijayakumar and Dinesh P Thampi of TCS" loading="lazy" />
+  </figure>
+  <div class="moment__text">
+    <p class="mono label">A room worth being in</p>
+    <h2 class="h2 h2--sm">When TCS leadership came to see our work</h2>
+    <p>During my internship at Finprov Learning, <a href="https://www.linkedin.com/in/arun-vijayakumar-b2061312/" target="_blank" rel="noopener">Arun Vijayakumar</a> (left), Technology Head for Europe at Tata Consultancy Services, came by to see the projects we'd been building.</p>
+    <p>With him was <a href="https://www.linkedin.com/in/dineshthampi/" target="_blank" rel="noopener">Dinesh P Thampi</a> (right), VP and Delivery Centre Head of TCS Kerala, who also sits on Finprov's advisory board. Still an intern, and already demoing to people who run enterprise tech at scale.</p>
+  </div>
+</section>
+
+<!-- ───────── PROOF ───────── -->
+<section class="sect proof">
+  <header class="sect__head">
+    <h2 class="h2">Checked by someone else</h2>
+  </header>
+  <ul class="proof__list">
+    <li>
+      <img src="assets/badge-aws.webp" width="1024" height="1024" alt="" loading="lazy" />
+      <div><p class="mono label">AWS · SAA-C03</p><p class="proof__name">Solutions Architect Associate</p></div>
+      <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/75749af5ba634e5fb3ed65b2deeda171" target="_blank" rel="noopener">Verify ↗</a>
+    </li>
+    <li>
+      <img src="assets/badge-azure.webp" width="1024" height="1024" alt="" loading="lazy" />
+      <div><p class="mono label">Microsoft · AI-103</p><p class="proof__name">AI Apps and Agents Developer Associate</p></div>
+      <a href="https://learn.microsoft.com/en-us/users/JesuJoelGeorge-8819/credentials/A74CD284F980DD52" target="_blank" rel="noopener">Verify ↗</a>
+    </li>
+    <li>
+      <span class="proof__num" aria-hidden="true">2</span>
+      <div><p class="mono label">Patents · published</p><p class="proof__name">Scorely and Quantum-Inspired IDS</p></div>
+      <a href="mailto:jesujoelgeorge@gmail.com?subject=Your%20patents">Ask me ↗</a>
+    </li>
+  </ul>
 </section>
 
 </main>
 
-<script type="module" src="main.js?v=62"></script>
+<!-- ───────── CONTACT ───────── -->
+<footer class="contact" id="contact">
+  <div class="kasavu kasavu--light" aria-hidden="true"></div>
+  <p class="mono label label--light">Contact</p>
+  <h2 class="contact__big">Let's build<br />something.</h2>
+  <div class="contact__row">
+    <button class="contact__email" id="copyEmail" data-email="jesujoelgeorge@gmail.com" aria-label="Copy email address">
+      <span class="contact__addr">jesujoelgeorge@gmail.com</span><span class="contact__copy mono" id="copyLabel">copy</span>
+    </button>
+    <nav class="contact__links" aria-label="Elsewhere">
+      <a href="https://www.linkedin.com/in/jesu-joel-george/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/jessuiii" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.finelabs.cloud/learn" target="_blank" rel="noopener">Fine Labs ↗</a>
+    </nav>
+  </div>
+  <div class="foot mono">
+    <span>© 2026 Jesu Joel George</span>
+    <span class="hand hand--sig">jesu was here</span>
+    <span>Built by vibing with Claude Code</span>
+  </div>
+</footer>
+
+</div>
+
+<script src="main.js?v=200" defer></script>
 </body>
 </html>
