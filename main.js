@@ -10,6 +10,16 @@ const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
 const root = document.documentElement;
 const hero = $("#hero");
+const FONTS = {
+  funnel: ["Funnel+Display:wght@400..800", '"Funnel Display"'],
+  familjen: ["Familjen+Grotesk:wght@400..700", '"Familjen Grotesk"'],
+  system: [null, "-apple-system"],
+};
+if (FONTS[params.get("font")]) {
+  const [fam, name] = FONTS[params.get("font")];
+  if (fam) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = `https://fonts.googleapis.com/css2?family=${fam}&display=swap`; document.head.appendChild(l); }
+  root.style.setProperty("--font", `${name}, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif`);
+}
 
 /* ================= places and live data ================= */
 const PLACES = {
@@ -138,7 +148,7 @@ function words() {
   for (const k of ["here", "home"]) {
     const d = data[k], s = skyOf(k), p = k === "here" ? "b" : "k";
     set(`${p}-sky`, `${d.temp != null ? d.temp + "° · " : ""}${LABEL[s.mode]}<small>${PH[s.phase]}${d.live ? "" : " · estimated"}</small>`);
-    const [sl, st] = sunNext(d); set(`${p}-sunL`, sl); set(`${p}-sun`, st);
+    const [sl, st] = sunNext(d); set(`${p}-sun`, `${st}<small>${sl.toLowerCase()}</small>`);
   }
   set("b-aqi", data.here.aqi != null ? `${data.here.aqi} · ${aqiWord(data.here.aqi)}<small>US AQI, live</small>` : `—<small>no reading right now</small>`);
   const [tr, why] = traffic(); set("b-traffic", `${tr}<small>${why} · estimated from the clock</small>`);
@@ -497,7 +507,7 @@ const sound = {
 const sb = $("#sound");
 sb.addEventListener("click", () => {
   sound.on = !sound.on;
-  sb.setAttribute("aria-pressed", sound.on); sb.textContent = sound.on ? "sound on" : "sound off";
+  sb.setAttribute("aria-pressed", sound.on); sb.textContent = sound.on ? "Sound on" : "Sound off";
   if (sound.on) { if (!sound.ac) sound.start(); else sound.ac.resume(); sound.level(); } else if (sound.ac) sound.ac.suspend();
 });
 
@@ -522,7 +532,7 @@ document.querySelectorAll("[data-drag]").forEach((el) => {
 const mail = $("#copyEmail"), hint = $("#copyHint");
 let ht = 0;
 mail.addEventListener("click", async () => {
-  try { await navigator.clipboard.writeText(mail.dataset.email); hint.textContent = "copied"; clearTimeout(ht); ht = setTimeout(() => (hint.textContent = "copy"), 2000); }
+  try { await navigator.clipboard.writeText(mail.dataset.email); hint.textContent = "Copied to your clipboard."; clearTimeout(ht); ht = setTimeout(() => (hint.textContent = "Click the address to copy it."), 2000); }
   catch { location.href = "mailto:" + mail.dataset.email; }
 });
 
