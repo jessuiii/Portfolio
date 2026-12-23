@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 200 175" width="200" height="175" role="img" aria-label="Daisy, the Fine Labs coach: a soft cream cloud in round ember glasses">
+<style>
+  .f { transform-origin: 50% 100%; transform-box: fill-box; animation: float 3.6s ease-in-out infinite; }
+  .e { transform-box: fill-box; transform-origin: center; animation: blink 5s infinite; }
+  .s { transform-box: fill-box; transform-origin: center; animation: shade 3.6s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+  @keyframes blink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.08); } }
+  @keyframes shade { 0%,100% { transform: scale(1); } 50% { transform: scale(.88); } }
+  @media (prefers-reduced-motion: reduce) { .f, .e, .s { animation: none; } }
+</style>
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9F0"/><stop offset="1" stop-color="#FBDDBF"/></linearGradient></defs>
+<ellipse class="s" cx="102" cy="176" rx="58" ry="7" fill="#2B1F35" opacity=".22"/>
+<g class="f">
+<path d="M40 150C18 150 12 118 34 108C30 82 62 72 76 88C82 56 126 52 134 86C160 74 184 100 164 118C188 130 176 152 154 150Z" fill="url(#b)" stroke="#EBCDAE" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M52 100C60 90 74 90 80 98" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+<ellipse cx="66" cy="128" rx="9" ry="5.5" fill="#F4A58A" opacity=".5"/><ellipse cx="130" cy="128" rx="9" ry="5.5" fill="#F4A58A" opacity=".5"/>
+<g class="e"><ellipse cx="82" cy="112" rx="7.5" ry="10" fill="#2B1F35"/><circle cx="84.5" cy="107.5" r="3" fill="#fff"/><circle cx="79.5" cy="116" r="1.3" fill="#fff" opacity=".7"/></g>
+<g class="e"><ellipse cx="116" cy="112" rx="7.5" ry="10" fill="#2B1F35"/><circle cx="118.5" cy="107.5" r="3" fill="#fff"/><circle cx="113.5" cy="116" r="1.3" fill="#fff" opacity=".7"/></g>
+<path d="M91 128q8 8 16 0" fill="none" stroke="#2B1F35" stroke-width="3.6" stroke-linecap="round"/>
+<g fill="#fff" fill-opacity=".14" stroke="#F0794D" stroke-width="3.6"><circle cx="82" cy="112" r="15.5"/><circle cx="116" cy="112" r="15.5"/></g>
+<path d="M97.5 110q1.5-3 3 0" fill="none" stroke="#F0794D" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M66.5 108L58 104M131.5 108L140 104" stroke="#F0794D" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="26" cy="132" r="10.5" fill="url(#b)" stroke="#EBCDAE" stroke-width="2.5"/>
+<circle cx="176" cy="132" r="10.5" fill="url(#b)" stroke="#EBCDAE" stroke-width="2.5"/>
+</g>
+</svg>
