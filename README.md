@@ -1,27 +1,17 @@
-# jesu.devs
+# Jesu Joel George
 
-Personal site of Jesu Joel George: https://jesu-devs.vercel.app
+My portfolio, live at [jesu-devs.vercel.app](https://jesu-devs.vercel.app). My name, in chrome, in front of a sunlit wall. Scroll and the sun goes down.
 
-The hero is a live picture of the sky over Bangalore (where I work) or Kochi (home).
-Time of day comes from real sunrise and sunset, the weather from [Open-Meteo](https://open-meteo.com),
-and the whole page takes its colours from that sky: bright on a clear day, navy at night,
-dark slate in a storm, plum and orange at sunrise and sunset. Lightning, rain and the
-optional sound are all drawn and generated in the browser.
-
-Live data: weather, US AQI, today's rain and Arabian Sea wave height (Open-Meteo, no key).
-Silk Board traffic is an estimate from the clock, and says so.
-
-## Run it locally
+Plain HTML, CSS and JavaScript, with no build step and no libraries.
 
 ```bash
-python3 -m http.server 5173
+python3 -m http.server 8000
 ```
 
-Preview any sky with query parameters, for example
-`?city=home&time=night&weather=storm` (`city`: here or home; `time`: day, dawn, dusk, night;
-`weather`: clear, cloudy, fog, drizzle, rain, storm).
+- `index.html`: the words.
+- `styles.css`: type and layout. The page also reads fine without WebGL.
+- `main.js`: the scene, in raw WebGL2. `WIDE` and `TALL` hold the camera shot for each section, matched to `data-shot` in the HTML.
 
-## Files
+After changing `styles.css` or `main.js`, raise the `?v=` number in `index.html`.
 
-- `index.html`, `styles.css`, `main.js`: the whole site, no build step
-- `assets/`: photos and the Fine Labs recording
+Fonts are Newsreader and Hanken Grotesk, both under the SIL Open Font License.
