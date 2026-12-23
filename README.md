@@ -1,27 +1,17 @@
-# jesu.devs
+# Jesu Joel George
 
-Personal site of Jesu Joel George: https://jesu-devs.vercel.app
+My portfolio, live at [jesu-devs.vercel.app](https://jesu-devs.vercel.app). It asks how long you have (10 seconds, 30 seconds or a minute) and rearranges itself to fit.
 
-The hero is a live picture of the sky over Bangalore (where I work) or Kochi (home).
-Time of day comes from real sunrise and sunset, the weather from [Open-Meteo](https://open-meteo.com),
-and the whole page takes its colours from that sky: bright on a clear day, navy at night,
-dark slate in a storm, plum and orange at sunrise and sunset. Lightning, rain and the
-optional sound are all drawn and generated in the browser.
-
-Live data: weather, US AQI, today's rain and Arabian Sea wave height (Open-Meteo, no key).
-Silk Board traffic is an estimate from the clock, and says so.
-
-## Run it locally
+Plain HTML, CSS and JavaScript, with no build step.
 
 ```bash
-python3 -m http.server 5173
+python3 -m http.server 8000
 ```
 
-Preview any sky with query parameters, for example
-`?city=home&time=night&weather=storm` (`city`: here or home; `time`: day, dawn, dusk, night;
-`weather`: clear, cloudy, fog, drizzle, rain, storm).
+- `index.html`: all the content, once. The shorter versions hide parts of it.
+- `styles.css`: three arrangements of the same parts, chosen by `data-time` on `<html>`.
+- `main.js`: stretches the name to fill its box, runs the clock, and moves between versions.
 
-## Files
+Link straight to a version with `#10-seconds`, `#30-seconds` or `#1-minute`. If you change the words, check they still fit the time. After changing `styles.css` or `main.js`, raise the `?v=` number in `index.html`.
 
-- `index.html`, `styles.css`, `main.js`: the whole site, no build step
-- `assets/`: photos and the Fine Labs recording
+Fonts are Anybody and Instrument Sans, both under the SIL Open Font License.
